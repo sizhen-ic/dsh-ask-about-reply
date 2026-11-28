@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ask about a reply",
+    "description": "Adds a follow-up button to every finished assistant reply. It opens a movable, resizable window (docked right by default) where you can ask what you did not understand. The question is answered as a branch of the same conversation: the Host quotes the whole conversation up to that reply plus the earlier turns of that window. Answers render through the same renderer as a real reply — headings, lists, tables, fenced code and LaTeX all match the main conversation — and each answer is a separate one-shot model call streamed into the window, never written back to the session. Window position and size are remembered; per-reply history lives in this browser."
+  }
+}

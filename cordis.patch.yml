@@ -1,0 +1,5 @@
+# ask-about-reply bundle patch: inserts the Host row that serves the side-answer route.
+- insert:
+    - id: ask-about-reply
+      name: 'dsh-ask-about-reply'
+      config: {}

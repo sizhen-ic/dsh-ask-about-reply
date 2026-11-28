@@ -1,0 +1,54 @@
+{
+  "name": "dsh-ask-about-reply",
+  "version": "1.1.0",
+  "description": "Ask a follow-up about any assistant reply in DeepSeek Harness: a movable, resizable side window that answers from the full conversation without writing to it.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "side-panel",
+    "follow-up",
+    "markdown",
+    "katex"
+  ],
+  "author": "sizhen-ic",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sizhen-ic/dsh-ask-about-reply.git"
+  },
+  "homepage": "https://github.com/sizhen-ic/dsh-ask-about-reply#readme",
+  "bugs": {
+    "url": "https://github.com/sizhen-ic/dsh-ask-about-reply/issues"
+  }
+}

@@ -29,7 +29,7 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
   reopening a window restores its quote.
 - Bilingual locale metadata (`locale/en.json`, `locale/zh.json`).
 
-## [1.0.0] — 2026-11-28
+## 1.0.0 — 2026-11-28
 
 ### Added
 
@@ -40,5 +40,4 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 - `POST /dsh-ask-about-reply/ask` Host route with session-context assembly and a
   stop button for cancellation.
 
-[1.1.0]: https://github.com/sizhen-ic/dsh-ask-about-reply/compare/v1.0.0...v1.1.0
-[1.0.0]: https://github.com/sizhen-ic/dsh-ask-about-reply/releases/tag/v1.0.0
+[1.1.0]: https://github.com/sizhen-ic/dsh-ask-about-reply/releases/tag/v1.1.0
